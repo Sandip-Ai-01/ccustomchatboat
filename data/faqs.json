@@ -1,0 +1,627 @@
+[
+  {
+    "category": "College Enquiry",
+    "question": "What courses are offered by the college?",
+    "answer": "Please check the latest approved course list on the college website or contact the admission office. Add your college's current course list in data/faqs.json."
+  },
+  {
+    "category": "College Enquiry",
+    "question": "How can I apply for admission?",
+    "answer": "You can apply through the official admission process. Please contact the admission office for the current application link, dates and eligibility."
+  },
+  {
+    "category": "College Enquiry",
+    "question": "Where is the college located?",
+    "answer": "Add the complete college address, nearby landmarks and map link here."
+  },
+  {
+    "category": "College Enquiry",
+    "question": "What are the college office hours?",
+    "answer": "Please add the official office working days and timings here."
+  },
+  {
+    "category": "College Enquiry",
+    "question": "How can I contact the college?",
+    "answer": "Add the official phone number, email address and website link here."
+  },
+  {
+    "category": "College Enquiry",
+    "question": "Is campus visit available?",
+    "answer": "Campus visits may be arranged through the admission office. Add the booking process and visiting hours here."
+  },
+  {
+    "category": "College Enquiry",
+    "question": "Is transport facility available?",
+    "answer": "Please confirm the available bus routes, stops, timings and fees with the transport department."
+  },
+  {
+    "category": "College Enquiry",
+    "question": "Is hostel facility available?",
+    "answer": "Please add hostel availability, room options, rules, capacity and contact details here."
+  },
+  {
+    "category": "College Enquiry",
+    "question": "Does the college provide scholarships?",
+    "answer": "Scholarships depend on eligibility and applicable schemes. Add the current scholarship list, criteria and application process here."
+  },
+  {
+    "category": "College Enquiry",
+    "question": "What documents are required for admission?",
+    "answer": "Common documents may include marksheets, identity proof, photographs and category certificate if applicable. Confirm the current official checklist with admissions."
+  },
+  {
+    "category": "College Enquiry",
+    "question": "Is lateral entry admission available?",
+    "answer": "Please add the current lateral-entry eligibility, branches and admission process here."
+  },
+  {
+    "category": "College Enquiry",
+    "question": "Can I get admission without an entrance exam?",
+    "answer": "Admission rules depend on the course and current regulations. Contact admissions for the latest criteria."
+  },
+  {
+    "category": "College Enquiry",
+    "question": "How can I get a college brochure?",
+    "answer": "Add the official brochure download link or admission office contact here."
+  },
+  {
+    "category": "College Enquiry",
+    "question": "Does the college have an anti-ragging policy?",
+    "answer": "The college should follow applicable anti-ragging rules. Add the official policy, committee contact and reporting channel here."
+  },
+  {
+    "category": "College Enquiry",
+    "question": "Who should I contact for general enquiries?",
+    "answer": "Please add the front desk or enquiry cell phone number and email address here."
+  },
+  {
+    "category": "Courses & Academics",
+    "question": "Which engineering branches are available?",
+    "answer": "Add the currently approved engineering branches and intake here."
+  },
+  {
+    "category": "Courses & Academics",
+    "question": "Is Computer Science available?",
+    "answer": "Please confirm the current course name, intake and approval status with the admission office."
+  },
+  {
+    "category": "Courses & Academics",
+    "question": "Is Artificial Intelligence and Machine Learning available?",
+    "answer": "Add the exact AI/ML programme name, intake and curriculum link here."
+  },
+  {
+    "category": "Courses & Academics",
+    "question": "What is the course duration?",
+    "answer": "Course duration depends on the programme. Add the official duration for each course here."
+  },
+  {
+    "category": "Courses & Academics",
+    "question": "Is the syllabus based on RGPV?",
+    "answer": "Please add the applicable university affiliation and syllabus link for each programme."
+  },
+  {
+    "category": "Courses & Academics",
+    "question": "Are practical labs conducted?",
+    "answer": "Add the lab schedule, facilities and practical learning details here."
+  },
+  {
+    "category": "Courses & Academics",
+    "question": "Are industry-oriented courses offered?",
+    "answer": "Add current industry certification, workshops and value-added course details here."
+  },
+  {
+    "category": "Courses & Academics",
+    "question": "Are extra classes available?",
+    "answer": "Add the department's policy for remedial classes, doubt sessions and extra academic support here."
+  },
+  {
+    "category": "Courses & Academics",
+    "question": "How are internal marks calculated?",
+    "answer": "Add the current university and college rules for internal assessment and attendance here."
+  },
+  {
+    "category": "Courses & Academics",
+    "question": "What is the attendance requirement?",
+    "answer": "Please refer to the current university and college attendance rules. Add the official percentage and condonation policy here."
+  },
+  {
+    "category": "Courses & Academics",
+    "question": "Are doubt-clearing sessions available?",
+    "answer": "Add faculty consultation hours and the process for requesting a doubt-clearing session here."
+  },
+  {
+    "category": "Courses & Academics",
+    "question": "Can students change their branch?",
+    "answer": "Branch change depends on university rules, seat availability and eligibility. Contact the academic section."
+  },
+  {
+    "category": "Courses & Academics",
+    "question": "Are online classes available?",
+    "answer": "Add the current policy and platform details here."
+  },
+  {
+    "category": "Courses & Academics",
+    "question": "Are assignments and projects compulsory?",
+    "answer": "Add the course-wise academic requirements and submission rules here."
+  },
+  {
+    "category": "Courses & Academics",
+    "question": "How can I contact my Head of Department?",
+    "answer": "Add the department office location, official email and contact process here."
+  },
+  {
+    "category": "Fees & Scholarships",
+    "question": "What is the annual tuition fee?",
+    "answer": "Fees vary by programme and admission category. Add the latest approved fee structure and academic year here."
+  },
+  {
+    "category": "Fees & Scholarships",
+    "question": "What is the total course fee?",
+    "answer": "Add the programme-wise total fee, including tuition and mandatory charges, here."
+  },
+  {
+    "category": "Fees & Scholarships",
+    "question": "Are hostel fees included in tuition fees?",
+    "answer": "Please add whether hostel and mess charges are separate, with the latest rates."
+  },
+  {
+    "category": "Fees & Scholarships",
+    "question": "What are the transport charges?",
+    "answer": "Add route-wise transport charges and payment schedule here."
+  },
+  {
+    "category": "Fees & Scholarships",
+    "question": "Can I pay fees in installments?",
+    "answer": "Add the approved installment options, due dates and conditions here."
+  },
+  {
+    "category": "Fees & Scholarships",
+    "question": "Which payment methods are accepted?",
+    "answer": "Add accepted online and offline payment modes and official payment instructions here."
+  },
+  {
+    "category": "Fees & Scholarships",
+    "question": "Is there a late fee for delayed payment?",
+    "answer": "Add the current late-fee policy and applicable deadlines here."
+  },
+  {
+    "category": "Fees & Scholarships",
+    "question": "How can I get a fee receipt?",
+    "answer": "Add the steps to download or collect an official fee receipt here."
+  },
+  {
+    "category": "Fees & Scholarships",
+    "question": "Is a fee refund available after cancellation?",
+    "answer": "Refunds are governed by the current college and regulatory policy. Add the official refund policy and contact here."
+  },
+  {
+    "category": "Fees & Scholarships",
+    "question": "Are scholarships available for reserved categories?",
+    "answer": "Add current government and institutional scholarship schemes, eligibility and portal links here."
+  },
+  {
+    "category": "Fees & Scholarships",
+    "question": "Is there a scholarship for meritorious students?",
+    "answer": "Add merit scholarship criteria, amount, renewal rules and application dates here."
+  },
+  {
+    "category": "Fees & Scholarships",
+    "question": "Can education loans be supported by the college?",
+    "answer": "Add the bonafide/document support process and any bank facilitation details here."
+  },
+  {
+    "category": "Fees & Scholarships",
+    "question": "Are examination fees separate?",
+    "answer": "Add the current university examination fee details and payment process here."
+  },
+  {
+    "category": "Fees & Scholarships",
+    "question": "Are there any hidden charges?",
+    "answer": "Publish a transparent, itemised fee structure and explain any additional compulsory charges here."
+  },
+  {
+    "category": "Fees & Scholarships",
+    "question": "Whom should I contact for fee-related issues?",
+    "answer": "Add the accounts office location, phone number, email and working hours here."
+  },
+  {
+    "category": "Placements & Careers",
+    "question": "What is the placement percentage?",
+    "answer": "Add verified placement data for the relevant graduating batch, including the calculation method and source."
+  },
+  {
+    "category": "Placements & Careers",
+    "question": "What is the highest package?",
+    "answer": "Add the highest verified offer, year, company and whether it is domestic or international."
+  },
+  {
+    "category": "Placements & Careers",
+    "question": "What is the average package?",
+    "answer": "Add the verified average package, batch year and calculation method. Avoid mixing median and average."
+  },
+  {
+    "category": "Placements & Careers",
+    "question": "Which companies visit the campus?",
+    "answer": "Add companies that have actually recruited or conducted campus drives, with year and role details."
+  },
+  {
+    "category": "Placements & Careers",
+    "question": "Does the college provide placement training?",
+    "answer": "Add aptitude, communication, coding and interview training details with schedule."
+  },
+  {
+    "category": "Placements & Careers",
+    "question": "Are internships provided?",
+    "answer": "Add the internship support process, partner details and eligibility. Clarify that internships are not guaranteed."
+  },
+  {
+    "category": "Placements & Careers",
+    "question": "Is there a placement cell?",
+    "answer": "Add placement cell office location, email, phone and student contact process."
+  },
+  {
+    "category": "Placements & Careers",
+    "question": "Are mock interviews conducted?",
+    "answer": "Add mock interview frequency, registration process and preparation resources."
+  },
+  {
+    "category": "Placements & Careers",
+    "question": "Is aptitude training available?",
+    "answer": "Add aptitude training topics, schedule and trainer details here."
+  },
+  {
+    "category": "Placements & Careers",
+    "question": "Are coding classes available?",
+    "answer": "Add programming language, DSA and coding practice class details here."
+  },
+  {
+    "category": "Placements & Careers",
+    "question": "Can first-year students join placement activities?",
+    "answer": "Add the current year-wise eligibility and early career development activities here."
+  },
+  {
+    "category": "Placements & Careers",
+    "question": "Are off-campus opportunities shared?",
+    "answer": "Add the official channel where verified off-campus opportunities are posted."
+  },
+  {
+    "category": "Placements & Careers",
+    "question": "What is the placement eligibility criteria?",
+    "answer": "Add company-wise and college-wide eligibility rules, including CGPA, backlogs and attendance."
+  },
+  {
+    "category": "Placements & Careers",
+    "question": "Are core companies available for placements?",
+    "answer": "Add verified core-sector recruiters and roles by branch and year."
+  },
+  {
+    "category": "Placements & Careers",
+    "question": "Does the college offer career counselling?",
+    "answer": "Add counselling availability, booking process and placement cell contact here."
+  },
+  {
+    "category": "Infrastructure & Campus",
+    "question": "Does the college have Wi-Fi?",
+    "answer": "Add campus Wi-Fi coverage, access process and usage policy here."
+  },
+  {
+    "category": "Infrastructure & Campus",
+    "question": "Are computer labs available?",
+    "answer": "Add lab count, systems, specifications, software and operating hours here."
+  },
+  {
+    "category": "Infrastructure & Campus",
+    "question": "Is there a library?",
+    "answer": "Add library timings, book collection, digital resources and membership rules here."
+  },
+  {
+    "category": "Infrastructure & Campus",
+    "question": "Does the college have a sports ground?",
+    "answer": "Add available outdoor sports facilities, timings and booking rules here."
+  },
+  {
+    "category": "Infrastructure & Campus",
+    "question": "Is there an indoor games facility?",
+    "answer": "Add indoor games available, location and access timings here."
+  },
+  {
+    "category": "Infrastructure & Campus",
+    "question": "Is there a cafeteria?",
+    "answer": "Add cafeteria location, operating hours and available facilities here."
+  },
+  {
+    "category": "Infrastructure & Campus",
+    "question": "Is there a medical room?",
+    "answer": "Add first-aid/medical facility details, timings and emergency contact here."
+  },
+  {
+    "category": "Infrastructure & Campus",
+    "question": "Is parking available?",
+    "answer": "Add student and visitor parking availability, location and rules here."
+  },
+  {
+    "category": "Infrastructure & Campus",
+    "question": "Are smart classrooms available?",
+    "answer": "Add classroom technology and facility details here."
+  },
+  {
+    "category": "Infrastructure & Campus",
+    "question": "Are seminar halls available?",
+    "answer": "Add seminar hall capacity, facilities and booking procedure here."
+  },
+  {
+    "category": "Infrastructure & Campus",
+    "question": "Is there a bus facility?",
+    "answer": "Add bus routes, pickup points, timings and transport office contact here."
+  },
+  {
+    "category": "Infrastructure & Campus",
+    "question": "Are washrooms and drinking water facilities available?",
+    "answer": "Add facility locations and the process to report maintenance issues here."
+  },
+  {
+    "category": "Infrastructure & Campus",
+    "question": "Is the campus accessible for persons with disabilities?",
+    "answer": "Add verified accessibility features, ramps, lifts and support contacts here."
+  },
+  {
+    "category": "Infrastructure & Campus",
+    "question": "Are there separate common rooms?",
+    "answer": "Add available student common-room facilities and timings here."
+  },
+  {
+    "category": "Infrastructure & Campus",
+    "question": "How can I report an infrastructure problem?",
+    "answer": "Add the maintenance complaint form, helpdesk contact and expected response process here."
+  },
+  {
+    "category": "Student Life, Events & Games",
+    "question": "What clubs are available in the college?",
+    "answer": "Add active technical, cultural, literary and hobby clubs with faculty coordinators."
+  },
+  {
+    "category": "Student Life, Events & Games",
+    "question": "Are cultural events organised?",
+    "answer": "Add the annual cultural calendar and event participation process here."
+  },
+  {
+    "category": "Student Life, Events & Games",
+    "question": "Are technical events organised?",
+    "answer": "Add hackathons, coding contests, project expos and technical festival details here."
+  },
+  {
+    "category": "Student Life, Events & Games",
+    "question": "Can students participate in sports competitions?",
+    "answer": "Add selection trials, teams, coaches and competition details here."
+  },
+  {
+    "category": "Student Life, Events & Games",
+    "question": "Which outdoor games are available?",
+    "answer": "Add the actual outdoor sports facilities available on campus."
+  },
+  {
+    "category": "Student Life, Events & Games",
+    "question": "Which indoor games are available?",
+    "answer": "Add the actual indoor games and access details here."
+  },
+  {
+    "category": "Student Life, Events & Games",
+    "question": "Are gaming competitions organised?",
+    "answer": "Add approved esports or gaming event details, rules and dates here."
+  },
+  {
+    "category": "Student Life, Events & Games",
+    "question": "How can I join a student club?",
+    "answer": "Add club registration links, coordinator contacts and joining dates here."
+  },
+  {
+    "category": "Student Life, Events & Games",
+    "question": "Are annual festivals conducted?",
+    "answer": "Add festival names, typical schedule and official event page here."
+  },
+  {
+    "category": "Student Life, Events & Games",
+    "question": "Can students organise an event?",
+    "answer": "Add the event proposal, approval and venue booking process here."
+  },
+  {
+    "category": "Student Life, Events & Games",
+    "question": "Are industrial visits organised?",
+    "answer": "Add recent verified industrial visits and the student selection process here."
+  },
+  {
+    "category": "Student Life, Events & Games",
+    "question": "Are guest lectures conducted?",
+    "answer": "Add department-wise guest lecture schedule and speaker information here."
+  },
+  {
+    "category": "Student Life, Events & Games",
+    "question": "Are NSS or social activities available?",
+    "answer": "Add current social service programmes and coordinator contact here."
+  },
+  {
+    "category": "Student Life, Events & Games",
+    "question": "Is there a student grievance cell?",
+    "answer": "Add grievance submission link, committee contact and escalation process here."
+  },
+  {
+    "category": "Student Life, Events & Games",
+    "question": "Where can I find event updates?",
+    "answer": "Add official website, notice board and verified social media links here."
+  },
+  {
+    "category": "Feedback & Support",
+    "question": "How can I give feedback about the college?",
+    "answer": "Use the official student feedback form. Add the feedback form URL here."
+  },
+  {
+    "category": "Feedback & Support",
+    "question": "Can I submit anonymous feedback?",
+    "answer": "Add whether anonymous feedback is accepted and explain privacy and follow-up rules."
+  },
+  {
+    "category": "Feedback & Support",
+    "question": "How can I complain about a facility?",
+    "answer": "Submit a complaint through the official helpdesk. Add the form, email and escalation process here."
+  },
+  {
+    "category": "Feedback & Support",
+    "question": "How can I report a bullying or ragging incident?",
+    "answer": "Contact the authorised anti-ragging committee immediately. Add verified emergency contacts and reporting channels here."
+  },
+  {
+    "category": "Feedback & Support",
+    "question": "How can I contact a faculty member?",
+    "answer": "Use the official department directory or academic portal. Add the correct link here."
+  },
+  {
+    "category": "Feedback & Support",
+    "question": "How do I report a website issue?",
+    "answer": "Add the website support email or IT helpdesk form here."
+  },
+  {
+    "category": "Feedback & Support",
+    "question": "Can parents share feedback?",
+    "answer": "Add the parent feedback process, meeting schedule and official contact here."
+  },
+  {
+    "category": "Feedback & Support",
+    "question": "How can I track my complaint?",
+    "answer": "Add the complaint reference number process and status-tracking link here."
+  },
+  {
+    "category": "Feedback & Support",
+    "question": "Is student counselling available?",
+    "answer": "Add verified student support or counselling services and appointment contact here."
+  },
+  {
+    "category": "Feedback & Support",
+    "question": "How is feedback used?",
+    "answer": "Explain how feedback is reviewed, assigned, acted upon and reported back to students here."
+  },
+  {
+    "category": "Feedback & Support",
+    "question": "Can I suggest a new club or activity?",
+    "answer": "Add the student proposal process and student affairs contact here."
+  },
+  {
+    "category": "Feedback & Support",
+    "question": "How do I report a safety concern?",
+    "answer": "Use the college's verified safety or emergency reporting channel. Add contacts here."
+  },
+  {
+    "category": "Feedback & Support",
+    "question": "How can I contact the grievance committee?",
+    "answer": "Add the official committee members, office, email and contact hours here."
+  },
+  {
+    "category": "Feedback & Support",
+    "question": "Is there a suggestion box?",
+    "answer": "Add the physical location or online suggestion form link here."
+  },
+  {
+    "category": "Feedback & Support",
+    "question": "Will my feedback remain confidential?",
+    "answer": "Explain the college's actual confidentiality policy and its limits here."
+  },
+  {
+    "category": "Examinations & Results",
+    "question": "When are semester examinations held?",
+    "answer": "Refer to the latest university examination timetable. Add the official timetable link here."
+  },
+  {
+    "category": "Examinations & Results",
+    "question": "Where can I download the exam timetable?",
+    "answer": "Add the official university timetable link and steps here."
+  },
+  {
+    "category": "Examinations & Results",
+    "question": "How can I download my admit card?",
+    "answer": "Add the official admit card portal and instructions here."
+  },
+  {
+    "category": "Examinations & Results",
+    "question": "What should I do if my admit card has an error?",
+    "answer": "Contact the examination cell immediately. Add the contact and correction deadline here."
+  },
+  {
+    "category": "Examinations & Results",
+    "question": "How can I check my result?",
+    "answer": "Add the official university result portal and instructions here."
+  },
+  {
+    "category": "Examinations & Results",
+    "question": "What is the process for revaluation?",
+    "answer": "Add the current university revaluation rules, fees and deadline link here."
+  },
+  {
+    "category": "Examinations & Results",
+    "question": "What happens if I have a backlog?",
+    "answer": "Add the applicable university rules for supplementary/backlog examinations here."
+  },
+  {
+    "category": "Examinations & Results",
+    "question": "How can I apply for a migration certificate?",
+    "answer": "Add the application form, required documents, fees and processing time here."
+  },
+  {
+    "category": "Examinations & Results",
+    "question": "How can I get a transcript?",
+    "answer": "Add the transcript request process, charges and academic office contact here."
+  },
+  {
+    "category": "Examinations & Results",
+    "question": "Whom should I contact for exam-related issues?",
+    "answer": "Add the examination cell location, email, phone and working hours here."
+  },
+  {
+    "category": "Admissions & Safety",
+    "question": "Are admissions currently open?",
+    "answer": "Admission status changes. Add the verified current status, last date and official application link here."
+  },
+  {
+    "category": "Admissions & Safety",
+    "question": "What is the minimum eligibility for admission?",
+    "answer": "Add course-wise eligibility from the latest approved admission rules."
+  },
+  {
+    "category": "Admissions & Safety",
+    "question": "Can I get a campus tour before admission?",
+    "answer": "Add campus tour booking details and visitor rules here."
+  },
+  {
+    "category": "Admissions & Safety",
+    "question": "Is there a girls' hostel?",
+    "answer": "Add verified hostel availability, capacity, facilities, fees and warden contact here."
+  },
+  {
+    "category": "Admissions & Safety",
+    "question": "Are security guards available on campus?",
+    "answer": "Add verified campus security arrangements and security office contact here."
+  },
+  {
+    "category": "Admissions & Safety",
+    "question": "Is CCTV installed on campus?",
+    "answer": "Add the actual CCTV coverage policy and privacy contact here."
+  },
+  {
+    "category": "Admissions & Safety",
+    "question": "What are the hostel rules?",
+    "answer": "Add current hostel timings, attendance, visitor and leave rules here."
+  },
+  {
+    "category": "Admissions & Safety",
+    "question": "Is there an emergency contact number?",
+    "answer": "Add verified campus emergency and local emergency contact details here."
+  },
+  {
+    "category": "Admissions & Safety",
+    "question": "Are visitors allowed inside campus?",
+    "answer": "Add visitor registration, ID and visiting-hour rules here."
+  },
+  {
+    "category": "Admissions & Safety",
+    "question": "How can I verify official college information?",
+    "answer": "Use the official college website, admission office and published notices. Add official links here."
+  }
+]
